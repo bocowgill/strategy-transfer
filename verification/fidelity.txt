@@ -1,0 +1,4 @@
+16 exact targets; 285 lines; 12043 bytes
+PASS seven pinned W008 proof modules and one sharpness presentation corollary
+PASS original hashes, W008 inventory binding and exact permitted source transformations
+PASS Challenge imports and limits, module headers, whitespace, and proof source trust scan

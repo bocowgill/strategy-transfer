@@ -1,0 +1,323 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+project:
+  name: Local strategy-transfer certificates for games with draws
+  description: A two-player directed arena has disjoint terminal winning labels, and infinite play or an unlabelled
+    sink draws. Local certificates relate two positions and choose one coordinate to advance, with existential
+    choice on the designated player's turn and universal opponent coverage. Rank strictly descends on victory
+    coordinates and may reset on nonloss coordinates. The certificate proves that at least one of the two separate
+    objectives holds. We characterize strict caps exactly by winning deadlines and give the mixed-cap equivalence
+    under a necessary finite-deadline hypothesis on the potential opposing victory. With complementary victory
+    and opposing nonloss demands on a common middle arena, caps m and n universally compose with cap m max(1,n)+n.
+    Alternating deterministic countdowns attain this bound for every pair, including zero, and arbitrary bounded
+    memory normalizes to residual modes. We also formalize opening and fork conditions for first-player victory
+    with draws and a local repair rule preserving victory and nonloss. The cap measures delay in the specified
+    calculus.
+  authors:
+  - Bo Cowgill
+  responsible_maintainers:
+  - Bo Cowgill
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  - cs.GT
+  - cs.LO
+  - cs.DM
+  - econ.TH
+  msc2020:
+  - 91A46
+  - 91A05
+  - 91A43
+  - 91A50
+  - 68Q60
+  - 68Q85
+sources:
+- title: Local strategy-transfer certificates for games with draws
+  authors:
+  - Bo Cowgill
+  type: original-proof
+  relationship: other
+  location: research-note.md and the W008 source hashes in source-provenance.json
+  note: Standalone presentation of the original W008 formal proof of the stated asynchronous threshold and
+    cap calculus. Seven modules were also included as supporting proofs in the companion capture-game classification.
+    The earlier entry's compared results are distinct. The exact literature priority remains unconfirmed.
+- title: Alternating Refinement Relations
+  authors:
+  - Rajeev Alur
+  - Thomas A. Henzinger
+  - Orna Kupferman
+  - Moshe Y. Vardi
+  id: https://www.cs.huji.ac.il/~ornak/publications/concur98.pdf
+  type: paper
+  relationship: background
+  location: Section 3
+  note: Alternating simulation and local comparison games with contravariant control.
+- title: Synthesising Succinct Strategies in Safety Games with an Application to Real-time Scheduling
+  authors:
+  - Gilles Geeraerts
+  - Joël Goossens
+  - Thi-Van-Anh Nguyen
+  - Amélie Stainer
+  id: https://verif.ulb.ac.be/ggeeraer/papers/reach-synth.pdf
+  type: paper
+  relationship: background
+  location: Section 4 and Definition 1
+  note: Turn-based alternating simulation and succinct strategies in finite safety and reachability games.
+- title: Small Progress Measures for Solving Parity Games
+  authors:
+  - Marcin Jurdziński
+  id: https://www.dcs.warwick.ac.uk/~mju/Papers/Jur00-STACS.pdf
+  type: paper
+  relationship: background
+  location: Definition 6 and Corollaries 7–8
+  note: Prior local progress-measure witnesses and alternating move quantifiers.
+- title: Linking Theorem Proving and Model-Checking with Well-Founded Bisimulation
+  authors:
+  - Panagiotis Manolios
+  - Kedar S. Namjoshi
+  - Robert Sumners
+  id: https://kedar-namjoshi.github.io/papers/Manolios-Namjoshi-Sumners-CAV-1999.pdf
+  type: paper
+  relationship: background
+  location: Definition 2
+  note: Well-founded stuttering comparison in labelled transition systems.
+- title: Parity game reductions
+  authors:
+  - Sjoerd Cranen
+  - Jeroen J. A. Keiren
+  - Tim A. C. Willemse
+  id: https://doi.org/10.1007/s00236-017-0301-x
+  type: paper
+  relationship: background
+  location: Section 6.2, Definitions 13–14 and Proposition 4
+  note: Governed stuttering equivalence and progress in asynchronous parity-game comparison.
+- title: Absolute Combinatorial Game Theory
+  authors:
+  - Urban Larsson
+  - Richard J. Nowakowski
+  - Carlos P. Santos
+  id: https://arxiv.org/abs/1606.01975
+  type: paper
+  relationship: background
+  location: Comparison and maintenance theorem
+  note: General framework for local game comparison in absolute universes.
+- title: 'When game comparison becomes play: Absolutely Categorical Game Theory'
+  authors:
+  - Urban Larsson
+  - Richard J. Nowakowski
+  - Carlos P. Santos
+  id: https://arxiv.org/abs/1609.02764
+  type: paper
+  relationship: background
+  location: Section 3, Definition 3.3 and Lemmas 3.4–3.5
+  note: Composition of maintenance strategies via the shared middle game.
+- title: Equivalences and Congruences on Infinite Conway Games
+  authors:
+  - Furio Honsell
+  - Marina Lenisa
+  - Rekha Redamalla
+  id: https://doi.org/10.1051/ita/2012001
+  type: paper
+  relationship: background
+  location: Section 4.1, pp. 247–249
+  note: Composition of game strategies, failure of unrestricted nonlosing composition, and fair alternatives
+    with cycles.
+- title: Bounding linear head reduction and visible interaction through skeletons
+  authors:
+  - Pierre Clairambault
+  id: https://arxiv.org/abs/1503.04034
+  type: paper
+  relationship: background
+  location: Sections 3.1.4–3.2 and Proposition 3.3
+  note: Quantitative interaction bounds in Hyland–Ong game semantics under a different size and arena model.
+- title: Strategy-Stealing is Non-Constructive
+  authors:
+  - Greg Bodwin
+  - Ofer Grossman
+  id: https://arxiv.org/abs/1911.06907
+  type: paper
+  relationship: background
+  location: Sections 1 and 3
+  note: Strategy stealing with draws, hardness of finding winning moves and generalized strategy stealing.
+related_formalizations:
+- id: https://github.com/bocowgill/capture-game-classes/tree/9cf37561bbcfb3e7002c02b9aaf6f3a41b051b2f
+  relationship: other
+  note: Companion result from the same W008 work. The seven reused modules are byte-identical to its Lean 4.35
+    supporting modules. Its eleven compared declarations classify bipartite graph-capture collections; none
+    is a target of this entry. This standalone repository isolates the distinct general strategy-transfer and
+    exact cap theorems.
+status:
+  scope: Arbitrary typed two-player directed arenas with disjoint terminal wins; unlabelled sinks and infinite
+    plays are drawn. The natural rank charges only strict victory-coordinate moves. Mixed-cap completeness
+    assumes every opposing forced win at the initial weak state has some finite deadline. Composition hides
+    a middle arena with victory for one player on the left and nonloss for its adversary on the right, not
+    arbitrary pairs of weak objectives. Sharpness is the minimum universal cap of that precise composition
+    rule, with unrestricted modes. The opening implications require the actual local comparison. No fixed game
+    value, strategy circuit bound, proof-size result or effective certificate-finding procedure is asserted.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  main_results:
+  - declaration: StrategyTransfer.safe_iff_controlledInvariant
+    file: ChessPerfectPlay/StrategyTransfer/Kernel.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: StrategyTransfer.goal_or_goal
+    file: ChessPerfectPlay/StrategyTransfer/Kernel.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: StrategyTransfer.TransferCertificate.time
+    file: ChessPerfectPlay/StrategyTransfer/Time.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: StrategyTransfer.TransferCertificate.strict_time
+    file: ChessPerfectPlay/StrategyTransfer/Pace.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: StrategyTransfer.capped_iff
+    file: ChessPerfectPlay/StrategyTransfer/Pace.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: StrategyTransfer.strict_capped_iff
+    file: ChessPerfectPlay/StrategyTransfer/Pace.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: StrategyTransfer.TransferCertificate.comp
+    file: ChessPerfectPlay/StrategyTransfer/Composition.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: StrategyTransfer.Capped.comp
+    file: ChessPerfectPlay/StrategyTransfer/Sharp.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: StrategyTransfer.TransferCertificate.capped
+    file: ChessPerfectPlay/StrategyTransfer/Sharp.lean
+    sorry_count: 0
+    axioms: []
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: StrategyTransfer.sharp_countdown
+    file: ChessPerfectPlay/StrategyTransfer/Publication.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: StrategyTransfer.TransferCertificate.transfers
+    file: ChessPerfectPlay/StrategyTransfer/Steal.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: StrategyTransfer.steal_cert
+    file: ChessPerfectPlay/StrategyTransfer/Steal.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: StrategyTransfer.strict_fork_time
+    file: ChessPerfectPlay/StrategyTransfer/Steal.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: StrategyTransfer.Repair.compile
+    file: ChessPerfectPlay/StrategyTransfer/Repair.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: StrategyTransfer.Repair.lift
+    file: ChessPerfectPlay/StrategyTransfer/Repair.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: StrategyTransfer.Repair.cap
+    file: ChessPerfectPlay/StrategyTransfer/Repair.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    framework: OpenAI Codex
+    tool_setup: Codex was used in the Lean formalization, statement extraction, module-system port, presentation
+      corollary, semantic controls, literature checking and local verification.
+  notes: Local kernel verification, full proof-body axiom audit and precise Comparator checks with Lean, con-ron
+    and NanoDa are recorded in verification/REPORT.md.
+fidelity:
+  divergences: Seven inherited proof modules are carried over from the prior W008 source with precisely recorded
+    Lean 4.35 module-visibility, import and compatibility changes. Publication.lean presents the existing exact
+    sharpness claim as an existential arena constrained by its full moves, turns and winning labels. Challenge.lean
+    states the actual game semantics and sixteen targets without importing the Solution. See source-provenance.json
+    and verification/REPORT.md.
+review:
+  status: self-assessed
+  reviewers:
+  - OpenAI Codex (local self-assessment)
+  notes: The exact statements, threshold and cap quantifiers, proof assembly and prior work were locally checked.
+    Comparator and independent kernels accepted the proof exports. Earlier scoped review of the companion classification
+    does not confer review of this result. Author review of this particular package remains to be confirmed.
+acknowledgements: We acknowledge the authors of the cited game comparison, refinement and progress-measure
+  works, and the Lean and Mathlib contributors.

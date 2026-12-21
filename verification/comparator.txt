@@ -1,0 +1,31 @@
+Local working directory: <TEMP>/strategy-transfer-comparator.lHqgtn
+Build completed successfully (9056 jobs).
+⚠ [9047/9048] Replayed Challenge
+warning: Challenge.lean:70:8: declaration uses `sorry`
+warning: Challenge.lean:91:8: declaration uses `sorry`
+warning: Challenge.lean:112:8: declaration uses `sorry`
+warning: Challenge.lean:118:8: declaration uses `sorry`
+warning: Challenge.lean:123:8: declaration uses `sorry`
+warning: Challenge.lean:129:8: declaration uses `sorry`
+warning: Challenge.lean:153:8: declaration uses `sorry`
+warning: Challenge.lean:168:8: declaration uses `sorry`
+warning: Challenge.lean:179:8: declaration uses `sorry`
+warning: Challenge.lean:187:8: declaration uses `sorry`
+warning: Challenge.lean:203:8: declaration uses `sorry`
+warning: Challenge.lean:218:8: declaration uses `sorry`
+warning: Challenge.lean:225:8: declaration uses `sorry`
+warning: Challenge.lean:270:8: declaration uses `sorry`
+warning: Challenge.lean:275:8: declaration uses `sorry`
+warning: Challenge.lean:280:8: declaration uses `sorry`
+Build completed successfully (9048 jobs).
+4cc7d1be50b49fc3d46c01a2fd5d5e4f3f494bc6f09d313cba5719b6c53d2fe3  <TEMP>/strategy-transfer-comparator.lHqgtn/challenge.ndjson
+8be816a66205ed645f9f21b59f41dbd152290fead7f3d5d30acc2a5e11375a06  <TEMP>/strategy-transfer-comparator.lHqgtn/solution.ndjson
+WARNING: Sandbox disabled, this run is not trustworthy.
+Running con-ron kernel on solution
+con-ron: accepted 2187 declarations (--verified)
+con-ron kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

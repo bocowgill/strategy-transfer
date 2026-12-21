@@ -1,0 +1,24 @@
+Local working directory: <TEMP>/strategy-transfer-comparator.lXgoaq
+Build completed successfully (9055 jobs).
+⚠ [9047/9048] Built Challenge (1.0s)
+warning: Challenge.lean:70:8: declaration uses `sorry`
+warning: Challenge.lean:91:8: declaration uses `sorry`
+warning: Challenge.lean:112:8: declaration uses `sorry`
+warning: Challenge.lean:118:8: declaration uses `sorry`
+warning: Challenge.lean:123:8: declaration uses `sorry`
+warning: Challenge.lean:129:8: declaration uses `sorry`
+warning: Challenge.lean:153:8: declaration uses `sorry`
+warning: Challenge.lean:168:8: declaration uses `sorry`
+warning: Challenge.lean:179:8: declaration uses `sorry`
+warning: Challenge.lean:197:8: declaration uses `sorry`
+warning: Challenge.lean:211:8: declaration uses `sorry`
+warning: Challenge.lean:226:8: declaration uses `sorry`
+warning: Challenge.lean:233:8: declaration uses `sorry`
+warning: Challenge.lean:278:8: declaration uses `sorry`
+warning: Challenge.lean:283:8: declaration uses `sorry`
+warning: Challenge.lean:288:8: declaration uses `sorry`
+Build completed successfully (9048 jobs).
+0bea431ef36ac088661e6cf2951ca3b6726932da8daef47a077b11aadcd1d4dd  <TEMP>/strategy-transfer-comparator.lXgoaq/challenge.ndjson
+e9fd245823ebbfd924dec80bf1db608778127c5b2529e427a7e6a62ed07a65c2  <TEMP>/strategy-transfer-comparator.lXgoaq/solution.ndjson
+WARNING: Sandbox disabled, this run is not trustworthy.
+error: Const does not match between challenge and target 'StrategyTransfer.Clock.path._proof_2'

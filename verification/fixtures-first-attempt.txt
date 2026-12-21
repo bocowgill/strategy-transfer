@@ -1,0 +1,22 @@
+scripts/Fixtures.lean:65:38: error: unsolved goals
+d : ℕ
+ih : ∀ (n : ℕ), Within branching true d (some n) ↔ n ≤ d
+n : ℕ
+left✝ : true = true
+eq✝ : some n = some 0
+eq : n = 0
+⊢ ?m.51 ≤ ?m.52
+scripts/Fixtures.lean:65:8: error: Type mismatch
+  LE.le.trans (Nat.zero_le ?m.51) (?m.56 (Eq.mp (Option.some.injEq n 0) eq))
+has type
+  0 ≤ ?m.52
+but is expected to have type
+  n ≤ d + 1
+'_private.scripts.Fixtures.0.StrategyTransfer.Fixtures.loop_no_win' depends on axioms: [propext, Quot.sound]
+'_private.scripts.Fixtures.0.StrategyTransfer.Fixtures.no_strict_loop_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.scripts.Fixtures.0.StrategyTransfer.Fixtures.bounded_implication_not_enough' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

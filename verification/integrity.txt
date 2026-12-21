@@ -1,0 +1,7 @@
+PASS all 184 original W008 evidence entries
+PASS seven inherited modules match the earlier standalone port byte-for-byte
+PASS sixteen target declarations have empty intersection with the prior eleven target declarations
+PASS Apache-2.0 license preserved byte-for-byte
+PASS tracked project diff whitespace check
+PASS standalone text inventory, source whitespace, credential-pattern scan and Markdown local links
+PASS no build-cache files, symlinks or binary files in deliverable inventory

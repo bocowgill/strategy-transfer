@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "StrategyTransfer.safe_iff_controlledInvariant",
+    "StrategyTransfer.goal_or_goal",
+    "StrategyTransfer.TransferCertificate.time",
+    "StrategyTransfer.TransferCertificate.strict_time",
+    "StrategyTransfer.capped_iff",
+    "StrategyTransfer.strict_capped_iff",
+    "StrategyTransfer.TransferCertificate.comp",
+    "StrategyTransfer.Capped.comp",
+    "StrategyTransfer.TransferCertificate.capped",
+    "StrategyTransfer.sharp_countdown",
+    "StrategyTransfer.TransferCertificate.transfers",
+    "StrategyTransfer.steal_cert",
+    "StrategyTransfer.strict_fork_time",
+    "StrategyTransfer.Repair.compile",
+    "StrategyTransfer.Repair.lift",
+    "StrategyTransfer.Repair.cap"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

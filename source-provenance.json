@@ -1,0 +1,49 @@
+{
+  "base_revision": "5c8e658bc8bd12392a3bbfa9a97540fc0d94ca6d",
+  "w008_manifest_sha256": "824cc395e8b8cd5377f331c028520c83c108420e9af86db6739de675be51705d",
+  "files": [
+    {
+      "path": "ChessPerfectPlay/StrategyTransfer/Composition.lean",
+      "original_sha256": "5b51b86622065498f938ebcdeded0f2851c9305c04f68d5321cd234de615e136",
+      "ported_sha256": "f92f5e3d1aa2c372283f779c5f04027d01616d91495eff4634ceb72a3c3318db"
+    },
+    {
+      "path": "ChessPerfectPlay/StrategyTransfer/Kernel.lean",
+      "original_sha256": "8b75a49f2d74237e3a01231dfe602a529a2cb3c5c213f95dd0b06caf86b0128d",
+      "ported_sha256": "a4ac3df3179d568437d80d9b50e73b53af208ca8ebc72d9b9cfd625205d96179"
+    },
+    {
+      "path": "ChessPerfectPlay/StrategyTransfer/Pace.lean",
+      "original_sha256": "b93b2fab2dc44c327689910f395bb9bbde4601887d373751038732d53fdf5dbe",
+      "ported_sha256": "62a28e56acb17a0368feeee161ec6519758c4b0d2e1f6884447118181ad1617e"
+    },
+    {
+      "path": "ChessPerfectPlay/StrategyTransfer/Repair.lean",
+      "original_sha256": "6766891e50b72448962d6d0f75cb2e2193249fe17047c3bf5ee94d831c1ae7d9",
+      "ported_sha256": "eed7465f75b9172407b1bf1c311785a1cbf5941889762d5a3d74edfab88d7c8b"
+    },
+    {
+      "path": "ChessPerfectPlay/StrategyTransfer/Sharp.lean",
+      "original_sha256": "d85fde3da1d8a16c7239f01303485a476c28490e244b0ab26e10625438c024fb",
+      "ported_sha256": "d9ac0f02ecfcc8bb5013594f7e3d5edb11951d6e6b4f73129212af81dba76555"
+    },
+    {
+      "path": "ChessPerfectPlay/StrategyTransfer/Steal.lean",
+      "original_sha256": "1bdc2337b4a53bf0b04aa6f5f14e1fcf21337a4f9b3071bceaf847fc816ce66f",
+      "ported_sha256": "6893bc836dcb94bbfec87168a2ca0a796b0ab4ad21ea822eb1568e5a4a32979c"
+    },
+    {
+      "path": "ChessPerfectPlay/StrategyTransfer/Time.lean",
+      "original_sha256": "6993cda1c5481036b0038d43bee12be46ed7ccbcc064e65fb9ec60b6f9343bf5",
+      "ported_sha256": "d330118b666435a9a74333766eb79d721a6f7720d6be91827f19c4eaa6ca275d"
+    }
+  ],
+  "port_notes": "The seven dependency modules are identical to the already checked Lean 4.35 port in capture-game-classes. Only module headers/visibility, the superseded Kernel import, and conditional simp lemma aliases differ from W008.",
+  "new_modules": [
+    {
+      "path": "ChessPerfectPlay/StrategyTransfer/Publication.lean",
+      "sha256": "993c7e94938766a8afc70a6872fd1a2ab009e85524d2da9ab3e855b4e54ad911",
+      "role": "A direct corollary of Clock.sharp specifying the witness arena by its move, terminal and turn equations."
+    }
+  ]
+}

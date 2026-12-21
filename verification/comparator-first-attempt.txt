@@ -1,0 +1,24 @@
+Local working directory: <TEMP>/strategy-transfer-comparator.kzNP5j
+Build completed successfully (9055 jobs).
+⚠ [9047/9048] Replayed Challenge
+warning: Challenge.lean:70:8: declaration uses `sorry`
+warning: Challenge.lean:91:8: declaration uses `sorry`
+warning: Challenge.lean:112:8: declaration uses `sorry`
+warning: Challenge.lean:118:8: declaration uses `sorry`
+warning: Challenge.lean:123:8: declaration uses `sorry`
+warning: Challenge.lean:129:8: declaration uses `sorry`
+warning: Challenge.lean:154:8: declaration uses `sorry`
+warning: Challenge.lean:162:8: declaration uses `sorry`
+warning: Challenge.lean:173:8: declaration uses `sorry`
+warning: Challenge.lean:191:8: declaration uses `sorry`
+warning: Challenge.lean:205:8: declaration uses `sorry`
+warning: Challenge.lean:220:8: declaration uses `sorry`
+warning: Challenge.lean:227:8: declaration uses `sorry`
+warning: Challenge.lean:272:8: declaration uses `sorry`
+warning: Challenge.lean:277:8: declaration uses `sorry`
+warning: Challenge.lean:282:8: declaration uses `sorry`
+Build completed successfully (9048 jobs).
+bb3fe04f09e2047230603ebbf6b5e775f4b52ec1f4e059c6becae967b727567a  <TEMP>/strategy-transfer-comparator.kzNP5j/challenge.ndjson
+e9fd245823ebbfd924dec80bf1db608778127c5b2529e427a7e6a62ed07a65c2  <TEMP>/strategy-transfer-comparator.kzNP5j/solution.ndjson
+WARNING: Sandbox disabled, this run is not trustworthy.
+error: Challenge and solution theorem statement do not match: 'StrategyTransfer.TransferCertificate.time'

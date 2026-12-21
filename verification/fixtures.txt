@@ -1,0 +1,7 @@
+'_private.scripts.Fixtures.0.StrategyTransfer.Fixtures.loop_no_win' depends on axioms: [propext, Quot.sound]
+'_private.scripts.Fixtures.0.StrategyTransfer.Fixtures.no_strict_loop_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.scripts.Fixtures.0.StrategyTransfer.Fixtures.bounded_implication_not_enough' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

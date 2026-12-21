@@ -1,0 +1,10 @@
+Local strategy-transfer certificates for games with draws
+Copyright Bo Cowgill.
+
+The standalone Lean project extracts seven previously checked modules
+from the local chess-perfect-play W008 research record, with recorded
+module and Mathlib compatibility changes. The new presentation theorem
+is a direct corollary of the existing sharpness proof. See
+source-provenance.json for the exact source hashes. Codex was used in
+the Lean formalization and verification. This project is licensed under
+Apache-2.0.

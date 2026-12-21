@@ -1,0 +1,10 @@
+✔ [9047/9056] Built ChessPerfectPlay.StrategyTransfer.Kernel (1.9s)
+✔ [9048/9056] Built ChessPerfectPlay.StrategyTransfer.Composition (1.9s)
+✔ [9049/9056] Built ChessPerfectPlay.StrategyTransfer.Time (1.9s)
+✔ [9050/9056] Built ChessPerfectPlay.StrategyTransfer.Pace (1.9s)
+✔ [9051/9056] Built ChessPerfectPlay.StrategyTransfer.Sharp (1.9s)
+✔ [9052/9056] Built ChessPerfectPlay.StrategyTransfer.Steal (1.8s)
+✔ [9053/9056] Built ChessPerfectPlay.StrategyTransfer.Repair (1.0s)
+✔ [9054/9056] Built ChessPerfectPlay.StrategyTransfer.Publication (1.9s)
+✔ [9055/9056] Built Solution (1.8s)
+Build completed successfully (9056 jobs).
