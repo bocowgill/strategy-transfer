@@ -76,9 +76,10 @@ proof modules as supporting material. Its eleven compared statements
 are disjoint from the sixteen here. The metadata explicitly declares this
 related formalization and the original W008 provenance.
 
-The status is self-assessed. The statement and semantic scope, proof
-assembly and prior work were audited locally. Human author review of this
-separate package is pending. The literature check found important direct
+The metadata status is author-reviewed. Bo Cowgill confirmed review of
+this standalone result and his responsibility as author and maintainer.
+The statement and semantic scope, proof assembly and prior work were
+audited locally. The literature check found important direct
 precedents for alternating simulation, progress measures and hiding through
 middle games. No exact matching semantic cap law and universal sharp
 witness theorem were located for these definitions. Priority remains

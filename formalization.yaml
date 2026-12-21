@@ -313,11 +313,13 @@ fidelity:
     states the actual game semantics and sixteen targets without importing the Solution. See source-provenance.json
     and verification/REPORT.md.
 review:
-  status: self-assessed
+  status: author-reviewed
   reviewers:
+  - Bo Cowgill (responsible author and maintainer)
   - OpenAI Codex (local self-assessment)
-  notes: The exact statements, threshold and cap quantifiers, proof assembly and prior work were locally checked.
-    Comparator and independent kernels accepted the proof exports. Earlier scoped review of the companion classification
-    does not confer review of this result. Author review of this particular package remains to be confirmed.
+  notes: Bo Cowgill confirmed that he reviewed the general strategy-transfer result and is its responsible author
+    and maintainer. The exact statements, threshold and cap quantifiers, proof assembly and prior work were
+    locally checked. Comparator and independent kernels accepted the proof exports. This author review covers
+    the standalone strategy-transfer result.
 acknowledgements: We acknowledge the authors of the cited game comparison, refinement and progress-measure
   works, and the Lean and Mathlib contributors.
