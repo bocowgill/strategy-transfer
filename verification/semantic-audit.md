@@ -39,5 +39,8 @@ calculus and its characterization and attainment, in the stated directed
 terminal-game model. Alternating simulation, stuttering, safety invariants,
 progress measures and composition via interaction and hiding are
 established techniques. See the [claim-level comparison](../novelty-audit.md).
-The assessment does not establish priority. Author review of this package
-remains to be confirmed.
+The preparation-stage assessment leaves mathematical priority undetermined.
+Bo Cowgill subsequently confirmed review of this standalone result and
+responsibility as author and maintainer, recorded on December 21, 2026.
+See the [author-reviewed metadata](../formalization.yaml) and the
+[review and verification record](REPORT.md#review-and-publication-boundary).

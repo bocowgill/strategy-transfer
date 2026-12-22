@@ -33,8 +33,10 @@ uses propext and Quot.sound. Each target's exact axiom list is in the audit.
 
 The local Comparator exported Challenge and Solution separately and
 accepted the exact target definitions and proofs using the trusted-source
-option `--inadvisably-no-sandbox`. Consequently the sandboxed official
-hosted preflight is outstanding. Export hashes from the final local run:
+option `--inadvisably-no-sandbox`. At the time of that local preparation,
+the official hosted preflight still awaited execution. Subsequent hosted
+evidence is recorded in the review and publication section below.
+Export hashes from the final local run:
 
 | Export | SHA-256 |
 | --- | --- |
@@ -89,6 +91,12 @@ Palomar's recently checked minimum is v4.35.0-rc2; the pinned stable
 toolchain complies, though it is outside the guaranteed rendering window
 beginning with v4.37.0. The 285-line, 12,043-byte Challenge fits the
 preferred 300-line and 32 KiB review surface and the hard limits.
-The [submission instructions](../SUBMIT.md) identify the official live
-policy and outstanding hosted checks. No repository publication or
-intake was performed for this package during preparation.
+The initial local preparation preceded GitHub publication and Palomar
+intake. The subsequent author-reviewed documentation revision at commit
+`8960e27967d71fa02220ed91f2242eebdbee4a4d` passed its
+[full hosted preflight](https://github.com/bocowgill/strategy-transfer/actions/runs/51086467684)
+and [Palomar mechanical verification](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/51088180529)
+for all sixteen targets. The present documentation clarifications preserve
+the verified proof files. The [submission instructions](../SUBMIT.md)
+identify the live policy and the exact-commit preflight required for each
+subsequent intake.

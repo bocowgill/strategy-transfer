@@ -1,6 +1,6 @@
 # Preparing a pinned registry entry
 
-Suggested public repository `bocowgill/strategy-transfer`.
+Public repository `bocowgill/strategy-transfer`.
 Registry title **Local strategy-transfer certificates for games with draws**.
 The Comparator configuration is `comparator.json`.
 
@@ -31,4 +31,7 @@ The Comparator configuration is `comparator.json`.
    from editorial acceptance and public registration.
 
 The complete local proof and metadata checks are recorded in
-[verification/REPORT.md](verification/REPORT.md). Palomar intake authorization remains pending.
+[verification/REPORT.md](verification/REPORT.md). The author authorized
+publication, initial intake and the documentation-revision resubmissions.
+Each revised source commit requires its own passing full preflight.
+Registration requires a separate decision on the resulting editorial review.
