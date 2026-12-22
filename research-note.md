@@ -239,13 +239,20 @@ certificate memory.
 
 ## 6. Repairs and scope
 
-`Repair` relates aligned source and target states. At a friendly source
-turn every source move has a corresponding friendly target move.
-At a live hostile source turn every hostile target move has either a
-source match or a legal friendly target response that restores alignment
-to the original source and strictly decreases a target height. The
-terminal conditions require a target sink at a source sink, preservation
-of source friendly wins and reflection of target hostile wins.
+`Repair` relates aligned source and target states. At a related pair with
+a live friendly source turn, it must be the friendly player's turn in
+the target, and every legal source move must have a legal target move
+whose successor is related to the source successor.
+
+At every related pair where it is the source opponent's turn and that
+opponent has a legal move, it must also be the target opponent's turn,
+and the target must have at least one legal move. For every legal target
+successor, either a legal source successor is related to it, or it is the
+friendly player's turn at that target successor and there is a legal
+friendly response restoring alignment to the original source while
+strictly decreasing the target height relative to the original target.
+The terminal conditions require a target sink at a source sink,
+preservation of source friendly wins and reflection of target hostile wins.
 
 Pending moves are recorded in the mode. `Repair.rank` assigns the
 residual required for strict steps in aligned or pending states. A
